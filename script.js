@@ -4,7 +4,7 @@ const checklistData = [
         title: 'TỪ KHÓA & INTENT',
         icon: 'key',
         items: [
-            { id: 'kw-1', title: '1 từ khóa chính rõ ràng', desc: 'Xác định mốt từ khóa chính duy nhất làm trọng tâm cho bài viết.' },
+            { id: 'kw-1', title: '1 từ khóa chính rõ ràng', desc: 'Xác định một từ khóa chính duy nhất làm trọng tâm cho bài viết.' },
             { id: 'kw-2', title: '5-10 từ khóa phụ liên quan', desc: 'Tìm và liệt kê các từ khóa phụ (LSI keywords) để làm phong phú nội dung.' },
             { id: 'kw-3', title: 'Nội dung match đúng intent', desc: 'Tìm hiểu -> giải thích; Mua hàng -> CTA, lợi ích; Không bị lệch chủ đề.' }
         ]
