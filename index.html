@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEO Checklist Pro | Master Your Content</title>
+    <meta name="description" content="A premium SEO checklist tool to perfectly optimize your unpublished articles before pushing them live.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i data-lucide="check-circle" class="logo-icon"></i>
+                    <span>SEO PRO</span>
+                </div>
+                <button class="menu-toggle" id="menu-toggle">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+            <div class="progress-container">
+                <div class="progress-info">
+                    <span class="progress-text">Overall Progress</span>
+                    <span class="progress-percentage" id="overall-percentage">0%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" id="overall-progress"></div>
+                </div>
+            </div>
+            <nav class="nav-links" id="nav-links">
+                <!-- Navigation links rendered via JS -->
+            </nav>
+            <div class="sidebar-footer" style="display: flex; flex-direction: column; gap: 12px;">
+                <button id="import-btn" class="btn-import">
+                    <i data-lucide="upload"></i> Nhập báo cáo
+                </button>
+                <input type="file" id="import-file" accept=".txt" style="display: none;" />
+                <button id="export-btn" class="btn-export">
+                    <i data-lucide="download"></i> Lưu báo cáo
+                </button>
+                <button id="reset-btn" class="btn-reset">
+                    <i data-lucide="rotate-ccw"></i> Làm mới
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="header-text">
+                    <h1>Bài Chưa Đăng Checklist</h1>
+                    <p>Hoàn thiện bài viết của bạn với checklist SEO chuẩn nhất</p>
+                </div>
+                <div class="article-input-group">
+                    <label for="article-title">Tên bài viết (Tùy chọn)</label>
+                    <input type="text" id="article-title" placeholder="Ví dụ: Hướng dẫn SEO Onpage 2026..." autocomplete="off">
+                </div>
+            </header>
+
+            <div class="checklist-container" id="checklist-container">
+                <!-- Checklist categories and items rendered via JS -->
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
